@@ -1,0 +1,15 @@
+# Beezlabs libs
+git+https://github.com/beezlabs-org/tulip-py-lib.git@1.0.3
+git+https://github.com/beezlabs-org/dms-py-lib@1.0.2
+
+# Microsoft Graph (SharePoint download)
+msal>=1.28.0
+requests>=2.32.3
+
+# Optional: path helpers
+path==16.9.0
+
+# Tests (optional)
+pytest~=8.2.1
+pytest-html~=4.1.1
+

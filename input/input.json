@@ -1,0 +1,85 @@
+{
+  "hiveBotId": "8cdda32f-d8f3-480c-af93-d51580d31abc",
+  "executionId": "00000000-0000-0000-0000-000000000000",
+  "connectionParams": null,
+  "proposedBotInputs": {
+    "siteIdBaseUrl": {
+      "value": "https://graph.microsoft.com/v1.0/sites/bacardi.sharepoint.com:/sites/",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "numberOfRetries": {
+      "value": 3,
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "retryIntervalInSeconds": {
+      "value": 30,
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "siteName": {
+      "value": "GLOBALBacardiAutomationServices",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "accessTokenUrlExtension": {
+      "value": "/oauth2/token",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "accessTokenBaseurl": {
+      "value": "https://login.microsoftonline.com/",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "downloadBaseUrl": {
+      "value": "https://graph.microsoft.com/v1.0/sites/",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "directory": {
+      "value": "/drive/root:/General/Development/PEX/",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "Sharepoint_cred": {
+      "value": "Sharepoint_cred",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "DMS_identity": {
+      "value": "tulipGeneric",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "tulipHostName": {
+      "value": "https://dev-tulip.onebacardi.com",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "fileName": {
+      "value": "2004_AllAccounts_Oct25.xlsx",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    },
+    "ms_tenant_id": {
+      "value": "9e16780e-719d-496b-a880-24ac20c30a60",
+      "type": 0,
+      "objectTypeName": "",
+      "flowVariable": false
+    }
+  }
+}
